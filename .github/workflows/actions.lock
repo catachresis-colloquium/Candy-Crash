@@ -43,7 +43,7 @@ workflows:
         - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/rescript-deno-ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'denoland/setup-deno@v2.0.2'
+        - 'denoland/setup-deno@v2.0.5'
     '.github/workflows/scorecard.yml': []
     '.github/workflows/secret-scanner.yml': []
     '.github/workflows/workflow-linter.yml':
